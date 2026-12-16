@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.github\\workflows\\deploy-preview.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.github\\workflows\\deploy-preview.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.node-version||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.node-version||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.github\\workflows\\deploy.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.github\\workflows\\deploy.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\content\\nota 1.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
@@ -18,11 +22,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": ".node-version",
+              "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.node-version",
+              "RelativeDocumentMoniker": ".node-version",
+              "ToolTip": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.node-version",
+              "RelativeToolTip": ".node-version",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-16T16:33:18.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "nota 1.md",
               "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\content\\nota 1.md",
               "RelativeDocumentMoniker": "content\\nota 1.md",
@@ -35,12 +52,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "deploy-preview.yaml",
-              "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.github\\workflows\\deploy-preview.yaml",
-              "RelativeDocumentMoniker": ".github\\workflows\\deploy-preview.yaml",
-              "ToolTip": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.github\\workflows\\deploy-preview.yaml",
-              "RelativeToolTip": ".github\\workflows\\deploy-preview.yaml",
+              "DocumentIndex": 1,
+              "Title": "deploy.yaml",
+              "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.github\\workflows\\deploy.yaml",
+              "RelativeDocumentMoniker": ".github\\workflows\\deploy.yaml",
+              "ToolTip": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.github\\workflows\\deploy.yaml",
+              "RelativeToolTip": ".github\\workflows\\deploy.yaml",
               "ViewState": "AgIAABIAAAAAAAAAAAAAACQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
               "WhenOpened": "2026-12-16T16:27:44.424Z",

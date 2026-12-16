@@ -6,6 +6,6 @@
     "\\content",
     "\\quartz"
   ],
-  "SelectedNode": "\\.node-version",
+  "SelectedNode": "\\.github\\workflows\\deploy-v5.yaml",
   "PreviewInSolutionExplorer": false
 }
