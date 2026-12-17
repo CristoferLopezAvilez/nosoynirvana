@@ -6,6 +6,6 @@
     "\\content",
     "\\quartz"
   ],
-  "SelectedNode": "\\.github\\workflows\\deploy.yaml",
+  "SelectedNode": "\\quartz.config.yaml",
   "PreviewInSolutionExplorer": false
 }
