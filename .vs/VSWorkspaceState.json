@@ -3,8 +3,8 @@
     "",
     "\\.github",
     "\\.github\\workflows",
-    "\\content",
     "\\quartz"
   ],
+  "SelectedNode": "\\quartz.config.yaml",
   "PreviewInSolutionExplorer": false
 }

@@ -36,7 +36,7 @@
               "RelativeDocumentMoniker": "sync-conf.bat",
               "ToolTip": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\sync-conf.bat",
               "RelativeToolTip": "sync-conf.bat",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000614|",
               "WhenOpened": "2026-12-17T17:42:05.77Z",
               "EditorCaption": ""
@@ -51,8 +51,7 @@
               "RelativeToolTip": "quartz.config.yaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-12-16T17:25:33.118Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T17:25:33.118Z"
             },
             {
               "$type": "Document",
@@ -76,8 +75,7 @@
               "RelativeToolTip": ".github\\workflows\\deploy.yaml",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-12-16T16:27:44.424Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T16:27:44.424Z"
             }
           ]
         }

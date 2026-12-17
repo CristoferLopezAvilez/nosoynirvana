@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: nosoynirvana.github.io
+  baseUrl: cristoferlopezavilez.github.io/nosoynirvana
   ignorePatterns:
     - private
     - templates
