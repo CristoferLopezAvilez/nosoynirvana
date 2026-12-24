@@ -16,9 +16,9 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: "Inter"
-      body: "Inter"
-      code: "JetBrains Mono"
+      header: Inter
+      body: Inter
+      code: JetBrains Mono
     colors:
       lightMode:
          light: "#F4F6F8"
