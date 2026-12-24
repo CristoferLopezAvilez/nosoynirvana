@@ -16,30 +16,30 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+      header: "Inter"
+      body: "Inter"
+      code: "JetBrains Mono"
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+         light: "#F4F6F8"
+         lightgray: "#E0E5EA"
+         gray: "#9AA8B5"
+         darkgray: "#344454"
+         dark: "#18232D"
+         secondary: "#087F8C"
+         tertiary: "#159E91"
+         highlight: "rgba(8, 127, 140, 0.12)"
+         textHighlight: "#FDE68A"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+         light: "#101820"
+         lightgray: "#1C2935"
+         gray: "#526575"
+         darkgray: "#AAB8C5"
+         dark: "#D5DEE7"
+         secondary: "#35C6B0"
+         tertiary: "#65A9D8"
+         highlight: "rgba(53, 198, 176, 0.12)"
+         textHighlight: "#75652B"
   links:
     markdownLinkResolution: shortest
   contentIndex:
