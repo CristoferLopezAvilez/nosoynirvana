@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\content\\index.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:content\\index.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\quartz\\styles\\custom.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:quartz\\styles\\custom.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\quartz.config.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:quartz.config.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -34,11 +42,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.md",
+              "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\content\\index.md",
+              "RelativeDocumentMoniker": "content\\index.md",
+              "ToolTip": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\content\\index.md",
+              "RelativeToolTip": "content\\index.md",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACYAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-25T21:36:00.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "custom.scss",
+              "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\quartz\\styles\\custom.scss",
+              "RelativeDocumentMoniker": "quartz\\styles\\custom.scss",
+              "ToolTip": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\quartz\\styles\\custom.scss",
+              "RelativeToolTip": "quartz\\styles\\custom.scss",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002663|",
+              "WhenOpened": "2026-12-25T21:33:14.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "quartz.config.default.yaml",
               "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\quartz.config.default.yaml",
               "RelativeDocumentMoniker": "quartz.config.default.yaml",
@@ -50,7 +84,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "quartz.ts",
               "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\quartz.ts",
               "RelativeDocumentMoniker": "quartz.ts",
@@ -62,7 +96,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "sync-conf.bat",
               "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\sync-conf.bat",
               "RelativeDocumentMoniker": "sync-conf.bat",
@@ -74,7 +108,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "quartz.config.yaml",
               "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\quartz.config.yaml",
               "RelativeDocumentMoniker": "quartz.config.yaml",
@@ -82,12 +116,11 @@
               "RelativeToolTip": "quartz.config.yaml",
               "ViewState": "AgIAAGAAAAAAAAAAAIAwwG0AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-12-16T17:25:33.118Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T17:25:33.118Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": ".node-version",
               "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.node-version",
               "RelativeDocumentMoniker": ".node-version",
@@ -99,7 +132,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "deploy.yaml",
               "DocumentMoniker": "C:\\Users\\crist\\OneDrive\\Desktop\\CristoferLopezAvilez pages\\nosoynirvana\\.github\\workflows\\deploy.yaml",
               "RelativeDocumentMoniker": ".github\\workflows\\deploy.yaml",

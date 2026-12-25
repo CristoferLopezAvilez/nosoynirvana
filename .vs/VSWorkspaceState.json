@@ -3,9 +3,9 @@
     "",
     "\\.github",
     "\\.github\\workflows",
+    "\\content",
     "\\quartz",
     "\\quartz\\styles"
   ],
-  "SelectedNode": "\\quartz\\styles\\custom.scss",
   "PreviewInSolutionExplorer": false
 }
