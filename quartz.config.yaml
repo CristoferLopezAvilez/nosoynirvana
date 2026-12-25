@@ -16,30 +16,30 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Inter
-      body: Inter
-      code: JetBrains Mono
+      header: "Inter"
+      body: "Inter"
+      code: "JetBrains Mono"
     colors:
       lightMode:
-         light: "#F4F6F8"
-         lightgray: "#E0E5EA"
-         gray: "#9AA8B5"
-         darkgray: "#344454"
-         dark: "#18232D"
-         secondary: "#087F8C"
-         tertiary: "#159E91"
-         highlight: "rgba(8, 127, 140, 0.12)"
-         textHighlight: "#FDE68A"
+        light: "#F4F6F2"
+        lightgray: "#E1E8DF"
+        gray: "#9AA99A"
+        darkgray: "#344434"
+        dark: "#182418"
+        secondary: "#248B43"
+        tertiary: "#35A957"
+        highlight: "rgba(53, 169, 87, 0.12)"
+        textHighlight: "#E8D88A"
       darkMode:
-         light: "#101820"
-         lightgray: "#1C2935"
-         gray: "#526575"
-         darkgray: "#AAB8C5"
-         dark: "#D5DEE7"
-         secondary: "#35C6B0"
-         tertiary: "#65A9D8"
-         highlight: "rgba(53, 198, 176, 0.12)"
-         textHighlight: "#75652B"
+        light: "#101510"
+        lightgray: "#1A241A"
+        gray: "#465646"
+        darkgray: "#A8B5A5"
+        dark: "#E3EDE2"
+        secondary: "#48D66A"
+        tertiary: "#35A957"
+        highlight: "rgba(72, 214, 106, 0.12)"
+        textHighlight: "#75652B"
   links:
     markdownLinkResolution: shortest
   contentIndex:
